@@ -68,3 +68,19 @@ coverage/
 *.tar
 **bin/
 **obj/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== Node =====
+node_modules/
+
+# ===== Archives that are course material (kept in spite of *.zip above) =====
+!H1/ClientSide/WeatherApp/assets/icons.zip
+!H1/SQL/mysql-dark-mode.zip
+!H2/CCNA/SRWE_v7_02_Instructor_PowerPoints.zip
